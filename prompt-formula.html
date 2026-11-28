@@ -10,4 +10,5 @@
 <script>
 var C = ["#FFC738", "#FF3D81", "#5B2EFF", "#12D6A3", "#C2189B"], esc = function (s) { return String(s).replace(/[&<>]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]; }); };
 document.getElementById("parts").innerHTML = Rules.PROMPT_PARTS.map(function (p, i) { return '<li style="--c:' + C[i] + '"><div class="k"><b>' + (i + 1) + '</b><small>' + p.part + '</small></div><div><h3>' + p.part.charAt(0) + p.part.slice(1).toLowerCase() + '</h3><p class="job">' + p.job + '</p><p class="txt">' + esc(p.text) + '</p></div></li>'; }).join("");
-</script></body></html>
+</script><script src="/a11y.js" defer></script>
+</body></html>

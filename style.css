@@ -312,3 +312,10 @@ footer a { color: var(--pink2); }
 .day-time { list-style: none; padding: 0; display: grid; gap: 8px; } .day-time li { background: var(--bg2); border-radius: 12px; padding: 10px 12px; } .day-time b { display: block; color: var(--pink); font-size: 13.5px; text-transform: uppercase; letter-spacing: .05em; }
 .story { width: 100%; font: 15px/1.5 Inter, system-ui, sans-serif; padding: 12px; border: 2px solid var(--line); border-radius: 14px; background: var(--card); color: var(--ink); }
 @media (max-width: 640px) { .combo { grid-template-columns: 1fr; } .sch-dl { grid-template-columns: 1fr; } .sch-dl dd { margin-bottom: 6px; } .guide .facts { grid-template-columns: 1fr; } }
+
+/* Reflow (WCAG 1.4.4 / 1.4.10): the hero never pushes past small screens, even with enlarged text. */
+.hero-text { min-width: 0; }
+.hero h1 { overflow-wrap: break-word; hyphens: auto; }
+.hero { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
+@media (max-width: 920px) { .hero { grid-template-columns: minmax(0, 1fr); } }
+.hero-btns .btn { white-space: normal; min-width: 0; text-align: center; }

@@ -89,6 +89,7 @@ ${body}
   <p class="made">Built with AI by ${esc(SITE.publisher)}</p>
   <p><a href="/careers/">All careers</a> · <a href="/subjects/">What can I become with my subjects?</a> · <a href="/">Get 3 careers that fit you</a> · <a href="/faq/">FAQ</a> · <a href="/about/">About / who built this</a> · <a href="/whats-new/">What's new</a> · <a href="https://apprentice-pathway-explorer.vercel.app/">Apprentice Pathways Explorer</a></p>
 </footer>
+<script src="/a11y.js" defer></script>
 </body>
 </html>
 `;
